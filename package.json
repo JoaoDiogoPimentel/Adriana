@@ -1,0 +1,7 @@
+{
+  "name": "adriana-iria-booking",
+  "private": true,
+  "scripts": {
+    "start": "php -S localhost:8000"
+  }
+}
